@@ -139,5 +139,6 @@ This project was developed by extending an example provided by Ansys.
 The original PyAEDT motor simulation example served as the starting point for the development.
 
 - Ansys PyAEDT: PM Synchronous Motor Transient Analysis
+   https://github.com/ansys/pyaedt-examples/blob/main/examples/low_frequency/motor/aedt_motor/pm_synchronous.py
 
 The parametric modifications, DOE framework, GUI, progress monitoring, and automated data extraction were developed as part of this project.
