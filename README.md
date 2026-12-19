@@ -23,24 +23,24 @@ The original model was modified to allow external control of motor geometry and 
 
 The main parameters include:
 
-- ** Permanent magnet V-angle
-Magnet depth, length, and thickness
-Current phase angle
-Rotor and stator dimensions
-Winding parameters
-Operating speed and current
+- Permanent magnet V-angle
+- Magnet depth, length, and thickness
+- Current phase angle
+- Rotor and stator dimensions
+- Winding parameters
+- Operating speed and current
 ## Step 2: Python-Based DOE Framework
 
 A DOE framework was added to automate multiple simulation cases.
 
 The main features include:
 
-Python GUI for defining DOE conditions
-Parameter ranges and increments
-Selectable output parameters
-Simulation progress monitoring
-Elapsed, average, and estimated remaining time
-CSV-based input configuration
+- Python GUI for defining DOE conditions
+- Parameter ranges and increments
+- Selectable output parameters
+- Simulation progress monitoring
+- Elapsed, average, and estimated remaining time
+- CSV-based input configuration
 
 The GUI is designed to provide flexibility while keeping the simulation workflow relatively simple.
 
@@ -50,28 +50,28 @@ Simulation results are automatically collected and exported to CSV files.
 
 The outputs include:
 
-Motor performance
+**Motor performance**
 
-Average torque
-Torque ripple
-Efficiency
+- Average torque
+- Torque ripple
+- Efficiency
 
-Losses
+**Losses**
 
-Stator core loss
-Rotor core loss
-Magnet loss
-Copper loss
+- Stator core loss
+- Rotor core loss
+- Magnet loss
+- Copper loss
 
-Electrical characteristics
+**Electrical characteristics**
 
-Back EMF
-d-axis and q-axis currents
+- Back EMF
+- d-axis and q-axis currents
 
-Magnetic characteristics
+**Magnetic characteristics**
 
-Stator flux density
-Minimum magnetic field strength in permanent magnets
+- Stator flux density
+- Minimum magnetic field strength in permanent magnets
 
 The output items can be selected according to the purpose of the analysis.
 
@@ -83,8 +83,8 @@ Detailed magnetic field evaluations can significantly increase the simulation ti
 
 For the current model, typical computation times are approximately:
 
-2–2.5 minutes per case: Standard performance and loss calculations
-4–5 minutes per case: Including additional magnetic field evaluations
+- **2–2.5 minutes per case: Standard performance and loss calculations**
+- **4–5 minutes per case: Including additional magnetic field evaluations**
 
 These values are specific to the current simulation environment and settings.
 
@@ -114,9 +114,11 @@ The dic_cond dictionary provides a common interface for managing simulation para
 
 The workflow generates CSV files containing:
 
-Initial conditions: Motor geometry and operating parameters
-DOE conditions: Parameter combinations used in the simulations
-Simulation results: Calculated motor characteristics for each DOE case
+  　　　1.**Initial conditions:** Motor geometry and operating parameters
+
+  　　　2.**DOE conditions:** Parameter combinations used in the simulations
+
+  　　　3.**Simulation results:** Calculated motor characteristics for each DOE case
 
 These files can be used for further analysis, visualization, or optimization using external tools.
 
@@ -136,6 +138,6 @@ This project was developed by extending an example provided by Ansys.
 
 The original PyAEDT motor simulation example served as the starting point for the development.
 
-Ansys PyAEDT: PM Synchronous Motor Transient Analysis
+- Ansys PyAEDT: PM Synchronous Motor Transient Analysis
 
 The parametric modifications, DOE framework, GUI, progress monitoring, and automated data extraction were developed as part of this project.
