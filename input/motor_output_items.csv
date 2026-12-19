@@ -1,0 +1,17 @@
+avg_torque,1
+torque_ripple,1
+coreloss,1
+statorloss,1
+rotorloss,1
+magnetloss,1
+copperloss,1
+efficiency,1
+back_emf_paek,1
+back_emf_rms,1
+line_emf_peak,1
+l_d,1
+l_q,1
+stator_bmax_peak,0
+stator_bmax_avg,0
+stator_bmean_peak,0
+PM_H_min,0
