@@ -15,7 +15,7 @@ The objective is to demonstrate how electromagnetic simulation, design parameter
 
 The workflow was developed in three stages.
 
-Step 1: Parametric Motor Model
+## Step 1: Parametric Motor Model
 
 An Ansys PyAEDT motor example was used as the starting point.
 
@@ -23,13 +23,13 @@ The original model was modified to allow external control of motor geometry and 
 
 The main parameters include:
 
-Permanent magnet V-angle
+- ** Permanent magnet V-angle
 Magnet depth, length, and thickness
 Current phase angle
 Rotor and stator dimensions
 Winding parameters
 Operating speed and current
-Step 2: Python-Based DOE Framework
+## Step 2: Python-Based DOE Framework
 
 A DOE framework was added to automate multiple simulation cases.
 
@@ -44,7 +44,7 @@ CSV-based input configuration
 
 The GUI is designed to provide flexibility while keeping the simulation workflow relatively simple.
 
-Step 3: Automated Result Extraction
+## Step 3: Automated Result Extraction
 
 Simulation results are automatically collected and exported to CSV files.
 
