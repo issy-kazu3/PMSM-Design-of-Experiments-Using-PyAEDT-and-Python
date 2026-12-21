@@ -85,7 +85,9 @@ The outputs include:
 
 The output items can be selected according to the purpose of the analysis.
 
-![Parameters](image/reult.png)
+
+
+<img src="image/reult.png" width="600">
 
 # 3. Computational Cost and Flexibility
 
