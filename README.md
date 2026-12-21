@@ -11,7 +11,9 @@ An existing Ansys motor simulation example was first modified to support paramet
 
 The objective is to demonstrate how electromagnetic simulation, design parameter exploration, and automated result extraction can be combined into a practical engineering workflow.
 
-https://github.com/issy-kazu3/PMSM-Design-of-Experiments-Using-PyAEDT-and-Python/blob/main/image/overview.png
+<img width="156" height="152" alt="inductor" src="https://github.com/user-attachments/assets/915d4e28-277c-40b4-85b2-137171a9bc19" />
+
+
 
 # 2. Development Approach
 
