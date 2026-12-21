@@ -11,7 +11,7 @@ An existing Ansys motor simulation example was first modified to support paramet
 
 The objective is to demonstrate how electromagnetic simulation, design parameter exploration, and automated result extraction can be combined into a practical engineering workflow.
 
-<img width="156" height="152" alt="inductor" src="https://github.com/user-attachments/assets/915d4e28-277c-40b4-85b2-137171a9bc19" />
+![Parameters](image/overview.png)
 
 
 
@@ -33,6 +33,10 @@ The main parameters include:
 - Rotor and stator dimensions
 - Winding parameters
 - Operating speed and current
+
+
+<img src="image/parameters.png" width="400">
+
 ## Step 2: Python-Based DOE Framework
 
 A DOE framework was added to automate multiple simulation cases.
@@ -47,6 +51,8 @@ The main features include:
 - CSV-based input configuration
 
 The GUI is designed to provide flexibility while keeping the simulation workflow relatively simple.
+
+![Parameters](image/gui.png)
 
 ## Step 3: Automated Result Extraction
 
@@ -78,6 +84,8 @@ The outputs include:
 - Minimum magnetic field strength in permanent magnets
 
 The output items can be selected according to the purpose of the analysis.
+
+![Parameters](image/reult.png)
 
 # 3. Computational Cost and Flexibility
 
